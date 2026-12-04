@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d19"><title>极光星尘 · 粒子圣诞树源码</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080d19;color:#f4ecde;font:16px/1.55 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:clamp(16px,4vw,50px)}h1{font-family:serif;font-weight:500;letter-spacing:.10em;font-size:clamp(24px,4vw,40px);margin:0 0 20px}iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#030917;border-radius:10px}section{margin-block:22px}button,select,summary{font:inherit}button{border:0;border-radius:8px;color:#17151a;background:#efd8b1;padding:10px 19px;cursor:pointer}button:disabled{opacity:.65}summary{cursor:pointer;color:#d9e1fa}p{color:#b8c2d2;margin:.6em 0}label{display:block;margin:1em 0 .4em}select{max-width:100%;background:#111b2e;color:#dce6ef;border:1px solid #425069;padding:6px;border-radius:5px}pre,textarea{width:100%;max-height:45vh;overflow:auto;color:#b7d6d7;background:#0c1525;border:1px solid #283348;padding:14px;border-radius:8px;font:14px/1.55 ui-monospace,monospace}textarea{height:9em}#msg{margin-left:.7em;font-size:14px;color:#cce6dc}
+</style><main><h1>极光星尘</h1><iframe src="film.html" title="极光星尘 · 25 秒动画" allow="autoplay; fullscreen" allowfullscreen></iframe>
+<section><button id="copy" type="button">复制完整 HTML 源码</button><span id="msg" role="status"></span><p>把源码粘贴到支持 JavaScript 的 HTML 编辑器，即可运行同款动画。点播放画面的声音按钮可开启配乐。</p><textarea id="manual" hidden readonly aria-label="可手动复制的完整源码"></textarea></section>
+<details id="details"><summary>查看可编辑源码</summary><label for="module">选择模块</label><select id="module"></select> <button id="snippet">复制此模块</button><pre id="code"></pre></details></main>
+<script type="module">
+const get=id=>document.getElementById(id);
+async function read(path){const res=await fetch(path);if(!res.ok)throw Error('加载失败');return res.text()}
+async function copy(value){try{await navigator.clipboard.writeText(value);get('msg').textContent='已复制';get('manual').hidden=true}catch{const box=get('manual');box.hidden=false;box.value=value;box.focus();box.select();get('msg').textContent='请长按选区复制'}}
+let html;get('copy').onclick=async()=>{try{html??=await read('film.html');await copy(html)}catch{get('msg').textContent='加载失败，请重试'}};
+const select=get('module');let loaded=false;
+async function show(){const path=select.value;const code=await read('source/'+path);if(path===select.value)get('code').textContent=code}
+get('details').ontoggle=async()=>{if(loaded||!get('details').open)return;try{const paths=JSON.parse(await read('modules.json'));select.replaceChildren(...paths.map(p=>new Option(p,p)));await show();loaded=true}catch{get('code').textContent='源码加载失败，请重新展开'}}
+select.onchange=show;get('snippet').onclick=()=>copy(get('code').textContent);
+</script></html>
