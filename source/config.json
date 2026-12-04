@@ -1,0 +1,364 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 60,
+  "duration": 25,
+  "seed": 20261201,
+  "tree": {
+    "height": 6.2,
+    "radius": 2.35,
+    "layers": 21,
+    "branchesPerLayer": 12,
+    "needleDensity": 1.0,
+    "snowCoverage": 0.68,
+    "growthSpeed": 1,
+    "starRiseSpeed": 1,
+    "rotationSpeed": 0.21
+  },
+  "particleCount": 4300,
+  "preview": {
+    "width": 1440,
+    "particleCount": 2400,
+    "needleDensity": 0.78
+  },
+  "ribbon": {
+    "turns": 3.85,
+    "width": 0.082,
+    "speed": 0.27
+  },
+  "colors": [
+    "#ffbf6c",
+    "#559fff",
+    "#29edb1",
+    "#ac51f3",
+    "#f43a51",
+    "#ffc47c"
+  ],
+  "colorStops": [
+    14,
+    15.8,
+    17.6,
+    19.4,
+    21,
+    23.3
+  ],
+  "colorSpeed": 1,
+  "ornaments": 94,
+  "snowflakes": 0,
+  "fireworks": [
+    {
+      "time": 6.42,
+      "kind": "willow",
+      "x": -7.2,
+      "y": 5.9,
+      "z": -8.1,
+      "size": 1.5,
+      "color": "#ffdb9e"
+    },
+    {
+      "time": 7.37,
+      "kind": "sphere",
+      "x": 5.15,
+      "y": 5.75,
+      "z": -9.6,
+      "size": 1.45,
+      "color": "#b7dbff"
+    },
+    {
+      "time": 8.44,
+      "kind": "ring",
+      "x": -5.8,
+      "y": 7.15,
+      "z": -10.4,
+      "size": 1.33,
+      "color": "#f4c3de"
+    },
+    {
+      "time": 9.46,
+      "kind": "sphere",
+      "x": 5.8,
+      "y": 6.6,
+      "z": -9.6,
+      "size": 1.4,
+      "color": "#c3e6ff"
+    },
+    {
+      "time": 10.5,
+      "kind": "sphere",
+      "x": -8.7,
+      "y": 6.68,
+      "z": -10.8,
+      "size": 1.66,
+      "color": "#ffd09c"
+    },
+    {
+      "time": 11.56,
+      "kind": "willow",
+      "x": 5.75,
+      "y": 6.18,
+      "z": -9.15,
+      "size": 1.82,
+      "color": "#c4e2ff"
+    },
+    {
+      "time": 12.54,
+      "kind": "ring",
+      "x": -6.8,
+      "y": 7.6,
+      "z": -11.5,
+      "size": 1.4,
+      "color": "#b4f1dc"
+    },
+    {
+      "time": 13.03,
+      "kind": "sphere",
+      "x": 6.7,
+      "y": 5.27,
+      "z": -11.5,
+      "size": 1.35,
+      "color": "#e6c0ed"
+    },
+    {
+      "time": 13.6,
+      "kind": "willow",
+      "x": -10.7,
+      "y": 7.55,
+      "z": -10,
+      "size": 2.1,
+      "color": "#ffd099"
+    },
+    {
+      "time": 14.52,
+      "kind": "ring",
+      "x": 5.25,
+      "y": 7.0,
+      "z": -10.5,
+      "size": 1.51,
+      "color": "#f5d5af"
+    },
+    {
+      "time": 15.5,
+      "kind": "sphere",
+      "x": -7.4,
+      "y": 7.78,
+      "z": -11.8,
+      "size": 1.79,
+      "color": "#aaaaff"
+    },
+    {
+      "time": 16.65,
+      "kind": "sphere",
+      "x": 6.4,
+      "y": 6.6,
+      "z": -10.4,
+      "size": 1.8,
+      "color": "#a6ddff"
+    },
+    {
+      "time": 17.54,
+      "kind": "willow",
+      "x": -10.1,
+      "y": 6.85,
+      "z": -10.1,
+      "size": 1.82,
+      "color": "#a5ead9"
+    },
+    {
+      "time": 18.29,
+      "kind": "sphere",
+      "x": 5.02,
+      "y": 7.45,
+      "z": -11,
+      "size": 1.46,
+      "color": "#e6bfff"
+    },
+    {
+      "time": 19.0,
+      "kind": "ring",
+      "x": -8.0,
+      "y": 7.45,
+      "z": -12,
+      "size": 1.58,
+      "color": "#ddabff"
+    },
+    {
+      "time": 19.91,
+      "kind": "willow",
+      "x": 6.55,
+      "y": 6.85,
+      "z": -10.9,
+      "size": 1.88,
+      "color": "#eeb0bf"
+    },
+    {
+      "time": 20.73,
+      "kind": "sphere",
+      "x": -10.3,
+      "y": 7.62,
+      "z": -11.4,
+      "size": 1.77,
+      "color": "#ffc8b2"
+    },
+    {
+      "time": 21.6,
+      "kind": "willow",
+      "x": 6.65,
+      "y": 6.65,
+      "z": -9,
+      "size": 2.05,
+      "color": "#ffc88e"
+    },
+    {
+      "time": 22.46,
+      "kind": "willow",
+      "x": -7.75,
+      "y": 7.48,
+      "z": -10.8,
+      "size": 1.86,
+      "color": "#ffd398"
+    },
+    {
+      "time": 23.39,
+      "kind": "ring",
+      "x": 5.35,
+      "y": 7.22,
+      "z": -10.65,
+      "size": 1.58,
+      "color": "#ffdeb1"
+    },
+    {
+      "time": 24.11,
+      "kind": "willow",
+      "x": -10.9,
+      "y": 6.89,
+      "z": -11.2,
+      "size": 1.75,
+      "color": "#ffd5a2"
+    }
+  ],
+  "camera": [
+    [
+      0,
+      0.19,
+      0.8,
+      3.85,
+      0,
+      0.83,
+      0
+    ],
+    [
+      2,
+      0.22,
+      0.93,
+      4.55,
+      0,
+      0.89,
+      0
+    ],
+    [
+      5,
+      0.46,
+      1.65,
+      8.9,
+      -0.25,
+      1.98,
+      0
+    ],
+    [
+      7.2,
+      0.76,
+      2.46,
+      12.48,
+      -0.62,
+      2.98,
+      0
+    ],
+    [
+      8.15,
+      0.9,
+      2.68,
+      13.28,
+      -0.76,
+      3.19,
+      0
+    ],
+    [
+      9,
+      0.98,
+      2.75,
+      13.2,
+      -0.85,
+      3.19,
+      0
+    ],
+    [
+      11.6,
+      1.06,
+      2.56,
+      12.75,
+      -0.88,
+      3.16,
+      0
+    ],
+    [
+      14,
+      1.04,
+      2.79,
+      13.5,
+      -1.32,
+      3.13,
+      0
+    ],
+    [
+      20.5,
+      0.16,
+      3.0,
+      14.35,
+      -1.93,
+      3.03,
+      0
+    ],
+    [
+      25,
+      -0.38,
+      3.1,
+      15.25,
+      -2.18,
+      2.98,
+      0
+    ]
+  ],
+  "title": "Merry Christmas",
+  "subtitle": "圣诞快乐 · 2026",
+  "scriptFont": "Pinyon Script",
+  "chineseFont": "Noto Sans SC",
+  "codeBackground": true,
+  "audio": {
+    "music": "audio/music.wav",
+    "effects": "audio/sfx.wav",
+    "seed": 76412
+  },
+  "background": "#070e1d",
+  "aurora": {
+    "speed": 0.23,
+    "brightness": 1,
+    "colors": [
+      "#48dfb0",
+      "#4aafdb",
+      "#a079e3"
+    ]
+  },
+  "starParticles": 9600,
+  "titleFade": [
+    10.95,
+    11.8
+  ],
+  "titleScale": 1.24,
+  "groundDust": {
+    "count": 38000,
+    "radius": 5.65,
+    "intensity": 1.2
+  },
+  "codeOpacity": 0.63,
+  "codeLinesPerSecond": 1.8
+}
